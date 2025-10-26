@@ -1,0 +1,16 @@
+
+user_input = input("Enter a number: ")
+if user_input.isdigit():
+    num = int(user_input)
+    print(f"\n✅ You entered a valid integer: {num}")
+    print(f"➡ As float: {float(num)}")
+    print(f"➡ As string: {str(num)}")
+    print(f"➡ As boolean: {bool(num)}")
+
+else:
+    print("\n❌ Invalid input! Please enter a valid number.")
+print("\n--- Type Conversion Example ---")
+a = 10          # int
+b = 2.5         # float
+c = a + b       # int + float → float
+print(f"{a} + {b} = {c} (Type: {type(c).__name__})")
